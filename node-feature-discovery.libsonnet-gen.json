@@ -1,0 +1,10 @@
+{
+  "description": "node-feature-discovery jsonnet library",
+  "groups": "nfd.k8s-sigs.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/kubernetes-sigs/node-feature-discovery",
+    "crdPath": "deployment/base/nfd-crds",
+    "versionLimit": 4
+  }
+}
